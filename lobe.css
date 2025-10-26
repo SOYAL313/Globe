@@ -1,0 +1,26 @@
+.coming{
+    display:flex;
+    flex-direction:row;
+    justify-content:space-around;
+    align-items:center;
+}
+.Ai{
+    border-bottom: 7px #00b289;
+}
+.top{
+    margin-top: 0px;
+}   
+.view{
+    display: flex;
+    justify-content: right;
+    margin-top: 2;
+}
+.new{
+    align-items: center;
+    justify-content: center;
+    margin-top: 0;
+}
+.copo img{
+    width: 300px;
+    height: 200px;
+}

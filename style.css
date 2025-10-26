@@ -1,0 +1,59 @@
+.navbar {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 0;
+}
+.content{
+    display:flex;
+    flex-direction: row;
+    justify-content: flex-start;
+}
+.copy a {
+    color: black;
+    justify-content: space-around;
+    gap:20px
+}
+.heading{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.peragraf{
+    text-align: center;
+}
+.khan{
+    color:#00ffc3;
+}
+.soyab{
+    display: block;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+.new{
+    display:block;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    border-bottom: black;
+}
+.button{
+    background-color: #00ffc3;
+    color: white;
+    border-radius: 9px;
+}
+.Download{
+    background-color: #00ffc3;
+    color: white;
+    border-radius: 9px;
+}
+.footer{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 2px solid black;
+}
+iframe{
+    align-items: center;
+}
